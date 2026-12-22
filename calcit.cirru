@@ -3,59 +3,46 @@
   :about "|Machine-generated snapshot. Do not edit directly — changes will be overwritten. Use `calcit query` to inspect and `calcit edit`/`calcit tree` to modify. Run `calcit docs agents --contract` before mutations; use `--full` for first orientation or changed contract digest. Manual edits must follow format and schema conventions, then run `calcit edit format`."
   :package |app
   :entries $ {}
-    :default $ {} (:description |) (:init-fn 'app.main/main!) (:mode :native) (:reload-fn 'app.main/reload!) (:target :native)
-      :feature-policy $ {}
+    :default $ {} (:init-fn 'app.main/main!) (:mode :native) (:reload-fn 'app.main/reload!) (:target :native)
       :modules $ [] |calcit.std/
-      :type-slots $ {}
-    :test $ {} (:description |) (:init-fn 'app.test/main!) (:mode :native) (:reload-fn 'app.test/reload!) (:target :native)
-      :feature-policy $ {}
+    :test $ {} (:init-fn 'app.test/main!) (:mode :native) (:reload-fn 'app.test/reload!) (:target :native)
       :modules $ []
-      :type-slots $ {}
   :files $ {}
     'app.main $ %{} 'FileEntry
       :defs $ {}
-        'calling-func $ %{} 'CodeEntry (:doc |)
+        'calling-func $ %{} 'CodeEntry
           :code $ quote $ defn calling-func () (println "|todo bcc") &unit
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io)
-        'main! $ %{} 'CodeEntry (:doc |)
+        'main! $ %{} 'CodeEntry
           :code $ quote $ defn main! () (run-tests)
             set-interval! 2000 $ fn () $ calling-func
             , &unit
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io)
-        'on-error $ %{} 'CodeEntry (:doc |)
+        'on-error $ %{} 'CodeEntry
           :code $ quote $ defn on-error (message) (; draw-error-message message) &unit
-          :examples $ []
           :schema $ quote $ Fn String (-> Unit)
-        'reload! $ %{} 'CodeEntry (:doc |)
+        'reload! $ %{} 'CodeEntry
           :code $ quote $ defn reload! () (echo |Reloaded.) &unit
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io)
-      :ns $ %{} 'NsEntry (:doc |)
-        :code $ quote $ ns app.main
-          :require
-            app.test :refer $ run-tests
-            calcit.std.time :refer $ set-interval!
+      :ns $ %{} 'NsEntry $ :code
+        quote $ ns app.main $ :require
+          app.test :refer $ run-tests
+          calcit.std.time :refer $ set-interval!
     'app.test $ %{} 'FileEntry
       :defs $ {}
-        'main! $ %{} 'CodeEntry (:doc |)
+        'main! $ %{} 'CodeEntry
           :code $ quote $ defn main! () (run-tests)
-          :examples $ []
           :schema $ quote $ Fn (-> Unit)
-        'reload! $ %{} 'CodeEntry (:doc |)
+        'reload! $ %{} 'CodeEntry
           :code $ quote $ defn reload! () (println "|TODO reload") &unit
-          :examples $ []
           :schema $ quote $ Fn (-> Unit) (:features :io)
-        'run-tests $ %{} 'CodeEntry (:doc |)
+        'run-tests $ %{} 'CodeEntry
           :code $ quote $ defn run-tests () (test-add)
-          :examples $ []
           :schema $ quote $ Fn (-> Unit)
-        'test-add $ %{} 'CodeEntry (:doc |)
+        'test-add $ %{} 'CodeEntry
           :code $ quote $ defn test-add ()
             is= 2 $ + 1 1
-          :examples $ []
           :schema $ quote $ Fn (-> Unit)
-      :ns $ %{} 'NsEntry (:doc |)
-        :code $ quote $ ns app.test
-          :require $ calcit.test :refer $ is=
+      :ns $ %{} 'NsEntry $ :code
+        quote $ ns app.test $ :require
+          calcit.test :refer $ is=
