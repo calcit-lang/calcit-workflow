@@ -2,7 +2,7 @@
 
 Calcit **0.66.0** 的原生与 JavaScript 测试模板。
 
-在 [Calcit Viewer](https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-workflow) 中在线浏览 `calcit.cirru` 源码（基于本模板创建新仓库时，请将 `?repo=<owner>/<repo>` 替换为自己的仓库）。
+在 <a href="https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-workflow" target="_blank" rel="noopener noreferrer">Calcit Viewer</a> 中在线浏览 `calcit.cirru` 源码（基于本模板创建新仓库时，请将 `?repo=<owner>/<repo>` 替换为自己的仓库）。
 
 ## 对使用者的影响
 
