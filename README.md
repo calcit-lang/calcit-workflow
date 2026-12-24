@@ -2,6 +2,8 @@
 
 Calcit **0.66.0** 的原生与 JavaScript 测试模板。
 
+在 [Calcit Viewer](https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-workflow) 中在线浏览 `calcit.cirru` 源码（基于本模板创建新仓库时，请将 `?repo=<owner>/<repo>` 替换为自己的仓库）。
+
 ## 对使用者的影响
 
 CLI 与 `@calcit/procs` 配对升级到 0.66.0，需重新安装依赖并生成 JS。
